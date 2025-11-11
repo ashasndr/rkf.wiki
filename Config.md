@@ -1,10 +1,10 @@
-## TOOLS
+## Tools
 | variable | valid values | information  |
 |----------|--------------|--------------|
 edit_util="nano" | "nano", "nvim", "msedit" | can be customized to any valid command that lets you edit text
 display_util="less" | "cat", "more", "bat", $edit_util | can be customized to any valid command.
 
-## BEHAVIOUR
+## Behaviour
 
 | variable | valid values | information  |
 |----------|--------------|--------------|
