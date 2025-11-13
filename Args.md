@@ -37,3 +37,9 @@ Note: whenever the word "toggle" is mentioned, it will reverse the boolean value
 --ncsinfo<br>--ncssh | Copies NCS Info spreadsheet URL
 --ncsplaylist<br>--ncspl | Copies NCS Youtube playlist URL
 --changelog | Display changelogs
+
+## Example
+```bash
+rkf -mt --et 1510 --sb "i absolutely love this month"
+```
+rank all Monstercat songs `-m` from local files `-t` with an expresstitle `--et` of 1510 (YY/MM format of October 2015) and with a sub-title text `--sb`
