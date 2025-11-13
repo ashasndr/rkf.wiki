@@ -25,3 +25,25 @@ output_file="rankoutput.txt" | "any" string with a valid file name | will be sto
 input_file="rankinput.txt" | "any" string with a valid file name | will be stored in (rkfdir)/ranks
 err_file="errors.txt" | "any" string with a valid file name | will be stored in (rkfdir)/ranks 
 
+## Genres
+
+Defaults:
+```
+declare -A GENRE_EMOJIS=(
+    ["Drum & Bass|Breaks|Neurofunk|Jump-Up"]=":PinkCircle:"
+    ["Future House|Techno"]=":PurpleCircle:"
+    ["Phonk|Brazilian Funk|Baile"]=":TealCircle:"
+    ["Jersey Club|Hip Hop|Trap"]=":GreenCircle:"
+    ["Future Bass|Kawaii"]=":LavenderCircle:"
+    ["Melodic Dubstep|Melodic Bass"]=":CyanCircle:"
+    ["Midtempo|Glitch Hop|Moombah"]=":MintCircle:"
+    ["Pop|Synthwave|Synthpop|Traditional|Funk|Disco"]=":OrangeCircle:"
+    ["Rock"]=":BlackCircle:"
+    ["Drumstep|Halftime"]=":RedCircle:"
+    ["Electro|House"]=":YellowCircle:"
+    ["Dubstep"]=":BlueCircle:"
+    ["Hardcore|Trance|Garage|Electronic|Hardstyle|Chillout|Ambient|LoFi|Miscellaneous"]=":WhiteCircle:"
+)
+
+DEFAULT_EMOJI=":WhiteCircle:."
+```
