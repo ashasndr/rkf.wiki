@@ -10,6 +10,7 @@ Note: whenever the word "toggle" is mentioned, it will reverse the boolean value
 -e | Toggle usage of VNF discord emojis for genres 
 -r | Use the last saved file and continue editing it
 -s | Toggle separators (-=-= :emoji: =-=-)
+-a | Toggle average (### Average monthly score: X/10)
 -t | Get from TSV files (MUST USE WITH --et/expresstitle)
 -2 | 2 columns copied (Artists, Songs)
 -3 | 3 columns copied (Genre, Artists, Songs)<br> if neither 2 or 3 are selected, it'll default to full document lines.
