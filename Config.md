@@ -15,6 +15,7 @@ default_copy=true | false, true | if true, it will copy it to the clipboard usin
 default_separators=true | false, true | if true, it will add separators '-=-= :+1: =-=-' to the ranking to make it more readable
 default_append_average=true | false, true | if true, it will add a ### Average monthly score: X.X/10
 is_os_windows=false | false, true | if true, it will add back `\r` in the output
+default_charcount=true | false, true | if true, will display character count after execution. (also adds in extra characters that discord has for emojis)
 
 ## Files
 
