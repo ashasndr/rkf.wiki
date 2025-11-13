@@ -45,5 +45,6 @@ declare -A GENRE_EMOJIS=(
     ["Hardcore|Trance|Garage|Electronic|Hardstyle|Chillout|Ambient|LoFi|Miscellaneous"]=":WhiteCircle:"
 )
 
-DEFAULT_EMOJI=":WhiteCircle:."
+default_color=":WhiteCircle:."
 ```
+will fallback to `default_color` if none of the patterns above match
